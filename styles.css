@@ -13,3 +13,4 @@
 @media(max-width:1150px){.header-inner{flex-wrap:wrap}.nav-group{width:100%;justify-content:space-between}}
 @media(max-width:700px){.student-list{grid-template-columns:1fr;gap:0}}
 .section-note{font-size:15px;color:var(--muted);max-width:850px;margin:-8px 0 25px}.preprint-status{border-left:2px solid var(--blue);padding-left:12px}.preprint-status strong{font-weight:600;color:var(--ink)}.preprint-archive:not([open]) .when-open,.preprint-archive[open] .when-closed{display:none}
+.project + .project{margin-top:40px}.project sub{line-height:0}
