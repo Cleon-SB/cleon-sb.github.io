@@ -14,3 +14,51 @@
 @media(max-width:700px){.student-list{grid-template-columns:1fr;gap:0}}
 .section-note{font-size:15px;color:var(--muted);max-width:850px;margin:-8px 0 25px}.preprint-status{border-left:2px solid var(--blue);padding-left:12px}.preprint-status strong{font-weight:600;color:var(--ink)}.preprint-archive:not([open]) .when-open,.preprint-archive[open] .when-closed{display:none}
 .project + .project{margin-top:40px}.project sub{line-height:0}
+
+
+/* Optional visitor statistics */
+#analytics-open {
+  background: transparent;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  align-self: flex-start;
+}
+#analytics-notice {
+  position: fixed;
+  z-index: 10;
+  right: clamp(12px, 2vw, 32px);
+  bottom: max(14px, env(safe-area-inset-bottom));
+  width: min(390px, calc(100% - 24px));
+  max-height: min(75vh, 34rem);
+  overflow-y: auto;
+  background: white;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+  box-shadow: 0 5px 24px rgb(32 43 59 / 12%);
+  border-radius: 4px;
+  padding: 18px 22px 20px;
+  color: var(--ink);
+  font: 14px/1.5 var(--sans);
+}
+#analytics-title { margin: 0; font-size: 21px; }
+#analytics-notice p { margin: 8px 0; }
+#analytics-notice summary { color: var(--blue); cursor: pointer; }
+#analytics-notice details p { color: var(--muted); font-size: 13px; }
+.analytics-actions { display: flex; gap: 12px; margin-top: 14px; }
+.analytics-actions button {
+  flex: 1;
+  min-height: 42px;
+  padding: 5px 8px;
+  border: 1px solid var(--blue);
+  border-radius: 3px;
+  color: var(--blue);
+  font-weight: 600;
+  background: white;
+  cursor: pointer;
+}
+.analytics-actions button:hover { color: white; background: var(--blue); }
+@media print { #analytics-open, #analytics-notice { display: none; } }
