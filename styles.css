@@ -16,6 +16,14 @@
 .project + .project{margin-top:40px}.project sub{line-height:0}
 
 
+.x-profile {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 15px;
+}
+
 /* Optional visitor statistics */
 #analytics-open {
   background: transparent;
